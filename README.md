@@ -1,16 +1,25 @@
-## Hi there 👋
+# Muhammad Arafat Hossain
 
-<!--
-**m-arafathossain/m-arafathossain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**React Native Software Engineer** · Dhaka, Bangladesh
 
-Here are some ideas to get you started:
+I build and ship production iOS and Android apps with React Native, Expo and TypeScript, with full-stack experience in Node.js. My work covers feature design, backend integration, performance and store releases, with 200+ builds shipped.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/m-arafathossain/) · [Email](mailto:hossainarafat.co@gmail.com)
+
+## Tech Stack
+
+| Area | Technologies |
+| --- | --- |
+| Mobile | React Native, Expo, TypeScript, React Navigation, Expo Router, Reanimated, FlashList |
+| State and Data | Redux Toolkit, RTK Query, TanStack Query, Redux Persist, REST APIs |
+| Integrations | Socket.io, SSE, Push Notifications, Deep Linking, Maps, Stripe, Square, PayPal |
+| Web and Backend | React, Next.js, Node.js, Express, MongoDB, MySQL, PostgreSQL |
+| Release and Quality | EAS, OTA Updates, Jest, React Native Testing Library, Sentry |
+| Cloud | AWS Amplify, S3, Linux VPS, Nginx |
+
+## GitHub
+
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=m-arafathossain&hide_border=true&theme=transparent" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m-arafathossain&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+</p>
